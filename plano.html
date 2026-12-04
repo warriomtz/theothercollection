@@ -417,6 +417,10 @@
   @media(max-width:620px){ .lb-prev,.lb-next{top:auto;bottom:10px;transform:none;} .lb-prev{left:14px;} .lb-next{right:14px;} }
   .plan-page{padding-block:clamp(32px,6vw,64px) clamp(48px,8vw,96px);}
   .plan-page .section-head{margin-bottom:32px;}
+  .plan .entry{opacity:var(--plan-line-opacity);}
+  .plan .entry *{fill:none;stroke:var(--plan-line);stroke-width:2;}
+  .plan .entry .entry-tile{opacity:.2;}
+  .plan .entry .entry-tile *{stroke-width:1.5;}
   .plan .furn{opacity:var(--plan-line-opacity);}
   .plan .furn *{fill:none;stroke:var(--plan-line);stroke-width:2;}
   .plan .cmp-ring{fill:none;stroke:var(--plan-line);stroke-width:2;opacity:var(--plan-line-opacity);}
@@ -464,7 +468,17 @@
           </mask>
         </defs>
         <rect class="plan-lines" x="40" y="120" width="1190" height="1920" mask="url(#planMask2417)"/>
-                <g class="furn" filter="url(#furnSoft)" aria-hidden="true" transform="translate(40 120)">
+                <g class="entry" filter="url(#furnSoft)" aria-hidden="true" transform="translate(40 120)">
+          <!-- puerta de entrada: hoja, giro y piso (como 3003) -->
+          <path class="entry-door" d="M62 1599 A210 210 0 0 1 272 1809"/>
+          <line class="entry-door" x1="62" y1="1599" x2="62" y2="1809"/>
+          <line class="entry-door" x1="62" y1="1810" x2="272" y2="1810"/>
+          <g class="entry-tile">
+            <line x1="92" y1="1605" x2="92" y2="1808"/><line x1="137" y1="1605" x2="137" y2="1808"/><line x1="181" y1="1605" x2="181" y2="1808"/><line x1="224" y1="1605" x2="224" y2="1808"/><line x1="266" y1="1700" x2="266" y2="1808"/>
+            <line x1="64" y1="1672" x2="268" y2="1672"/><line x1="64" y1="1789" x2="268" y2="1789"/>
+          </g>
+        </g>
+        <g class="furn" filter="url(#furnSoft)" aria-hidden="true" transform="translate(40 120)">
           <!-- comedor: mesa redonda 1 m (pedestal) centrada en hojas 1-2 + 2 sillas en diagonal -->
           <circle cx="268" cy="400" r="110"/>
           <circle cx="268" cy="400" r="26"/>
