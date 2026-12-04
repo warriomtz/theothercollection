@@ -417,7 +417,8 @@
   @media(max-width:620px){ .lb-prev,.lb-next{top:auto;bottom:10px;transform:none;} .lb-prev{left:14px;} .lb-next{right:14px;} }
   .plan-page{padding-block:clamp(32px,6vw,64px) clamp(48px,8vw,96px);}
   .plan-page .section-head{margin-bottom:32px;}
-  .plan .furn *{fill:none;stroke:var(--plan-line);stroke-width:3;opacity:.85;}
+  .plan .furn{opacity:var(--plan-line-opacity);filter:url(#furnSoft);}
+  .plan .furn *{fill:none;stroke:var(--plan-line);stroke-width:2;}
   .plan .cmp-ring{fill:none;stroke:var(--plan-line);stroke-width:2;opacity:var(--plan-line-opacity);}
   .plan .cmp-n{fill:var(--plan-win);}
   .plan .cmp-s{fill:none;stroke:var(--plan-line);stroke-width:2;opacity:var(--plan-line-opacity);}
@@ -457,6 +458,7 @@
       <svg viewBox="40 120 1190 1920" role="img" aria-labelledby="planAlt2417" xmlns="http://www.w3.org/2000/svg">
         <title id="planAlt2417" data-i18n="plan.alt">Plano del departamento</title>
         <defs>
+          <filter id="furnSoft" x="0" y="0" width="100%" height="100%"><feGaussianBlur stdDeviation="0.6"/></filter>
           <mask id="planMask2417" maskUnits="userSpaceOnUse" x="40" y="120" width="1190" height="1920">
             <image href="assets/img/plano-mask-hd.webp" x="40" y="120" width="1190" height="1920"/>
           </mask>
