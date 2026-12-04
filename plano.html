@@ -417,7 +417,7 @@
   @media(max-width:620px){ .lb-prev,.lb-next{top:auto;bottom:10px;transform:none;} .lb-prev{left:14px;} .lb-next{right:14px;} }
   .plan-page{padding-block:clamp(32px,6vw,64px) clamp(48px,8vw,96px);}
   .plan-page .section-head{margin-bottom:32px;}
-  .plan .furn{opacity:var(--plan-line-opacity);filter:url(#furnSoft);}
+  .plan .furn{opacity:var(--plan-line-opacity);}
   .plan .furn *{fill:none;stroke:var(--plan-line);stroke-width:2;}
   .plan .cmp-ring{fill:none;stroke:var(--plan-line);stroke-width:2;opacity:var(--plan-line-opacity);}
   .plan .cmp-n{fill:var(--plan-win);}
@@ -464,7 +464,7 @@
           </mask>
         </defs>
         <rect class="plan-lines" x="40" y="120" width="1190" height="1920" mask="url(#planMask2417)"/>
-                <g class="furn" aria-hidden="true" transform="translate(40 120)">
+                <g class="furn" filter="url(#furnSoft)" aria-hidden="true" transform="translate(40 120)">
           <!-- comedor: mesa redonda 1 m (pedestal) centrada en hojas 1-2 + 2 sillas en diagonal -->
           <circle cx="268" cy="400" r="110"/>
           <circle cx="268" cy="400" r="26"/>
@@ -517,14 +517,38 @@
       <svg viewBox="40 120 1190 1920" role="img" aria-labelledby="planAlt3003" xmlns="http://www.w3.org/2000/svg">
         <title id="planAlt3003" data-i18n="plan.alt">Plano del departamento</title>
         <defs>
+          <filter id="furnSoft3" x="0" y="0" width="100%" height="100%"><feGaussianBlur stdDeviation="0.6"/></filter>
           <mask id="planMask3003" maskUnits="userSpaceOnUse" x="40" y="120" width="1190" height="1920">
             <image href="assets/img/plano-mask-3003-hd.webp" x="40" y="120" width="1190" height="1920"/>
           </mask>
         </defs>
         <rect class="plan-lines" x="40" y="120" width="1190" height="1920" mask="url(#planMask3003)"/>
-        <text class="win" x="645" y="352" data-i18n="plan.windows">Ventanas de piso a techo</text>
-        <text class="lg" x="604" y="655" data-i18n="plan.living">Sala comedor</text>
-        <text class="lg" x="770" y="1290" data-i18n="plan.bedroom">Recámara</text>
+                <g class="furn" filter="url(#furnSoft3)" aria-hidden="true" transform="translate(40 120)">
+          <!-- comedor: igual que 2417 -->
+          <circle cx="255" cy="400" r="106"/>
+          <circle cx="255" cy="400" r="25"/>
+          <g transform="translate(190 538) rotate(12) scale(.963)"><rect x="-46" y="-46" width="92" height="92" rx="20"/><rect x="-46" y="28" width="92" height="18" rx="9"/></g>
+          <g transform="translate(320 538) rotate(-12) scale(.963)"><rect x="-46" y="-46" width="92" height="92" rx="20"/><rect x="-46" y="28" width="92" height="18" rx="9"/></g>
+          <!-- sofá cama: pegado a la ventana, respaldo hacia el comedor, frente hacia la TV -->
+          <rect x="460" y="172" width="240" height="490" rx="30"/>
+          <rect x="460" y="188" width="52" height="458" rx="20"/>
+          <rect x="474" y="172" width="226" height="42" rx="18"/>
+          <rect x="474" y="620" width="226" height="42" rx="18"/>
+          <line x1="512" y1="417" x2="692" y2="417"/>
+          <!-- repisas + escritorio: un solo mueble (TV empotrada arriba del escritorio) -->
+          <path d="M973 245 H1010 V468 H1075 V778 H973 Z" stroke-linejoin="round"/>
+          <g transform="translate(930 631) rotate(90) scale(.963)"><rect x="-46" y="-46" width="92" height="92" rx="24"/><rect x="-46" y="28" width="92" height="18" rx="9"/></g>
+          <!-- recámara: cama queen + mesa de noche -->
+          <rect x="490" y="965" width="321" height="428" rx="6"/>
+          <line x1="490" y1="1015" x2="811" y2="1015"/>
+          <rect x="503" y="1308" width="135" height="60" rx="16"/>
+          <rect x="663" y="1308" width="135" height="60" rx="16"/>
+          <rect x="570" y="1280" width="158" height="29" rx="8"/>
+          <rect x="832" y="1306" width="88" height="87" rx="4"/>
+        </g>
+        <text class="win" x="645" y="238" data-i18n="plan.windows">Ventanas de piso a techo</text>
+        <text class="lg" x="604" y="860" data-i18n="plan.living">Sala comedor</text>
+        <text class="lg" x="765" y="1035" data-i18n="plan.bedroom">Recámara</text>
         <text class="lg" x="231" y="1193" data-i18n="plan.kitchen">Cocina</text>
         <text class="sm" x="1054" y="1220" transform="rotate(90 1054 1220)" data-i18n="plan.closet">Closet</text>
         <text class="sm" x="752" y="1714" data-i18n="plan.bath">Baño</text>
